@@ -1,0 +1,12 @@
+{
+  "running": true,
+  "host": "http://127.0.0.1:23765",
+  "readiness": "ready",
+  "language_model": "vllm",
+  "precision": "8-bit",
+  "audio": "pytorch",
+  "device": "cuda",
+  "sheetsage2": false,
+  "busy": false,
+  "generating": []
+}
